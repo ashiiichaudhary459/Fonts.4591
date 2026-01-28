@@ -3,7 +3,7 @@ import os
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, ContextTypes, filters
 
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("8550870121:AAHnXMHiLnKPU83f2pyrfv0Bir9hKEQ9wGs")
 
 FONTS = [
     lambda t: f"⎯꯭̽𓆩 {t} 𓆪꯭̽⎯🍁",
